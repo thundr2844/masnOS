@@ -1,0 +1,6 @@
+#!/bin/bash
+
+echo "remove debian theming"
+echo "remember to not lose sanity doing the efing debian wall papers"
+echo "automate wifi manager commands upon boot"
+echo "make it boot more than once off"

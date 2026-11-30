@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE wallpapers SYSTEM "cinnamon-wp-list.dtd">
+
+<wallpapers>
+    <wallpaper>
+        <name>masnOS Light</name>
+        <filename>/usr/share/backgrounds/masnOS/light-background.jpg</filename>
+    </wallpaper>
+
+    <wallpaper>
+        <name>masnOS Dark</name>
+        <filename>/usr/share/backgrounds/masnOS/dark-background.jpg</filename>
+    </wallpaper>
+
+    <wallpaper>
+        <name>masnOS Space</name>
+        <filename>/usr/share/backgrounds/masnOS/space-background.jpg</filename>
+    </wallpaper>
+</wallpaper>

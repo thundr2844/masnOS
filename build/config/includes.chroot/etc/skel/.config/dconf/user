@@ -1,0 +1,6 @@
+[org/cinnamon/desktop/background]
+picture-uri='file:///usr/share/backgrounds/masnOS/light-background.jpg'
+picture-options='zoom'
+
+[org/cinnamon/applets/menu@cinnamon.org]
+menu-icon='/usr/share/pixmaps/masnOS/logo.png'

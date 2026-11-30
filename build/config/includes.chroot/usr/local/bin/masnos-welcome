@@ -1,0 +1,5 @@
+#!/bin/bash
+
+zenity --info \
+--title="Welcome to masnOS" \
+--text="Welcome to masnOS.  SYSINFO: v1.3 BUILDID: masn"

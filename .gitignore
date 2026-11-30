@@ -1,0 +1,10 @@
+# Build cache
+build/cache/
+
+# Generated ISO files
+build/*.iso
+build/masnos_part*
+
+# Logs
+build/*.log
+build/wget-log*

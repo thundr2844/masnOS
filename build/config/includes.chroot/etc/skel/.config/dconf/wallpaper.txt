@@ -1,0 +1,7 @@
+[/]
+picture-options='zoom'
+picture-uri='file:///usr/share/backgrounds/masnOS/light-background.jpg'
+
+[slideshow]
+delay=15
+image-source='directory:///home/mason/Pictures'

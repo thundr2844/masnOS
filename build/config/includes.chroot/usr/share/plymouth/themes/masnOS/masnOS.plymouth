@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=masnOS
+Description=masnOS boot splash
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/masnOS
+ScriptFile=/usr/share/plymouth/themes/masnOS/masnOS.script
